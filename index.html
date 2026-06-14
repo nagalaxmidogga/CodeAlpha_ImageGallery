@@ -1,0 +1,52 @@
+# CodeAlpha_ImageGallery
+A responsive Image Gallery built using HTML and CSS as part of the CodeAlpha Frontend Development Internship. The project displays multiple images in a clean and attractive gallery layout with hover effects, demonstrating basic web design and responsive styling skills.
+<!DOCTYPE html>
+<html>
+<head>
+<title>Image Gallery</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+text-align:center;
+background:#f4f4f4;
+}
+
+h1{
+color:#333;
+}
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.gallery img{
+width:250px;
+height:180px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+</style>
+</head>
+<body>
+
+<h1>My Image Gallery</h1>
+
+<div class="gallery">
+<img src="https://picsum.photos/250/180?1">
+<img src="https://picsum.photos/250/180?2">
+<img src="https://picsum.photos/250/180?3">
+<img src="https://picsum.photos/250/180?4">
+<img src="https://picsum.photos/250/180?5">
+<img src="https://picsum.photos/250/180?6">
+</div>
+
+</body>
+</html>
